@@ -1,0 +1,14 @@
+E:\VisualStudio\DynamicTaskLoader\DynamicTaskLoader\bin\Debug\net10.0\DynamicTaskLoader.exe
+E:\VisualStudio\DynamicTaskLoader\DynamicTaskLoader\bin\Debug\net10.0\DynamicTaskLoader.deps.json
+E:\VisualStudio\DynamicTaskLoader\DynamicTaskLoader\bin\Debug\net10.0\DynamicTaskLoader.runtimeconfig.json
+E:\VisualStudio\DynamicTaskLoader\DynamicTaskLoader\bin\Debug\net10.0\DynamicTaskLoader.dll
+E:\VisualStudio\DynamicTaskLoader\DynamicTaskLoader\bin\Debug\net10.0\DynamicTaskLoader.pdb
+E:\VisualStudio\DynamicTaskLoader\DynamicTaskLoader\obj\Debug\net10.0\DynamicTaskLoader.GeneratedMSBuildEditorConfig.editorconfig
+E:\VisualStudio\DynamicTaskLoader\DynamicTaskLoader\obj\Debug\net10.0\DynamicTaskLoader.AssemblyInfoInputs.cache
+E:\VisualStudio\DynamicTaskLoader\DynamicTaskLoader\obj\Debug\net10.0\DynamicTaskLoader.AssemblyInfo.cs
+E:\VisualStudio\DynamicTaskLoader\DynamicTaskLoader\obj\Debug\net10.0\DynamicTaskLoader.csproj.CoreCompileInputs.cache
+E:\VisualStudio\DynamicTaskLoader\DynamicTaskLoader\obj\Debug\net10.0\DynamicTaskLoader.dll
+E:\VisualStudio\DynamicTaskLoader\DynamicTaskLoader\obj\Debug\net10.0\refint\DynamicTaskLoader.dll
+E:\VisualStudio\DynamicTaskLoader\DynamicTaskLoader\obj\Debug\net10.0\DynamicTaskLoader.pdb
+E:\VisualStudio\DynamicTaskLoader\DynamicTaskLoader\obj\Debug\net10.0\DynamicTaskLoader.genruntimeconfig.cache
+E:\VisualStudio\DynamicTaskLoader\DynamicTaskLoader\obj\Debug\net10.0\ref\DynamicTaskLoader.dll
